@@ -1,0 +1,4 @@
+season_regime,shipments,on_time_pct,in_full_pct,otif_pct,penalty_inr,weather_disruption_pct
+Peak Q4 (Oct-Dec),10448,68.4,85.68,59.04,4506500.0,4.8
+Monsoon (Jul-Sep),8011,72.81,89.33,65.5,2636800.0,15.69
+Normal Months,15437,86.69,89.47,77.82,2615900.0,3.04

@@ -1,0 +1,151 @@
+product_id,sku_code,category,demand_profile,total_units_ordered,total_revenue_inr,cumulative_rev_pct,abc_class
+PRD-001,SKU-101-IND,Industrial Spare Parts,Stable,98659,835067948.0,10.79,A
+PRD-005,SKU-105-IND,Industrial Spare Parts,Seasonal,29430,611257879.42,18.7,A
+PRD-002,SKU-102-IND,Industrial Spare Parts,Stable,55264,585230326.22,26.26,A
+PRD-003,SKU-103-IND,Industrial Spare Parts,Stable,37132,503521334.9,32.77,A
+PRD-031,SKU-201-IT ,IT & Networking Hardware,Erratic,6602,388933588.3,37.8,A
+PRD-004,SKU-104-IND,Industrial Spare Parts,Stable,30617,299090064.88,41.66,A
+PRD-006,SKU-106-IND,Industrial Spare Parts,Stable,20518,250940237.99,44.91,A
+PRD-012,SKU-112-IND,Industrial Spare Parts,Seasonal,14837,191500569.99,47.38,A
+PRD-009,SKU-109-IND,Industrial Spare Parts,Seasonal,18043,166861432.08,49.54,A
+PRD-008,SKU-108-IND,Industrial Spare Parts,Stable,16836,159058519.95,51.6,A
+PRD-054,SKU-224-IT ,IT & Networking Hardware,Seasonal,4072,134514091.47,53.34,A
+PRD-007,SKU-107-IND,Industrial Spare Parts,Seasonal,22728,128015941.11,54.99,A
+PRD-043,SKU-213-IT ,IT & Networking Hardware,Erratic,4470,123071773.96,56.58,A
+PRD-033,SKU-203-IT ,IT & Networking Hardware,Erratic,5218,112341004.5,58.03,A
+PRD-015,SKU-115-IND,Industrial Spare Parts,Stable,9831,110217467.36,59.46,A
+PRD-030,SKU-130-IND,Industrial Spare Parts,Seasonal,6386,106699948.02,60.84,A
+PRD-035,SKU-205-IT ,IT & Networking Hardware,Stable,4321,98580690.0,62.11,A
+PRD-037,SKU-207-IT ,IT & Networking Hardware,Seasonal,5095,97952454.46,63.38,A
+PRD-048,SKU-218-IT ,IT & Networking Hardware,Erratic,3997,92129028.32,64.57,A
+PRD-028,SKU-128-IND,Industrial Spare Parts,Seasonal,7418,89580195.25,65.73,A
+PRD-019,SKU-119-IND,Industrial Spare Parts,Erratic,8529,87546118.88,66.86,A
+PRD-022,SKU-122-IND,Industrial Spare Parts,Seasonal,8104,86010993.6,67.97,A
+PRD-052,SKU-222-IT ,IT & Networking Hardware,Stable,3357,85889202.68,69.08,A
+PRD-039,SKU-209-IT ,IT & Networking Hardware,Erratic,4368,84466277.02,70.17,B
+PRD-059,SKU-229-IT ,IT & Networking Hardware,Erratic,3173,83270957.6,71.25,B
+PRD-011,SKU-111-IND,Industrial Spare Parts,Stable,11965,79238134.36,72.27,B
+PRD-036,SKU-206-IT ,IT & Networking Hardware,Erratic,5819,75568167.03,73.25,B
+PRD-018,SKU-118-IND,Industrial Spare Parts,Stable,8854,71415967.29,74.17,B
+PRD-020,SKU-120-IND,Industrial Spare Parts,Erratic,8253,68910829.35,75.07,B
+PRD-042,SKU-212-IT ,IT & Networking Hardware,Stable,4288,67078962.4,75.93,B
+PRD-051,SKU-221-IT ,IT & Networking Hardware,Stable,3679,66153935.34,76.79,B
+PRD-013,SKU-113-IND,Industrial Spare Parts,Stable,10467,64254173.69,77.62,B
+PRD-034,SKU-204-IT ,IT & Networking Hardware,Stable,4822,60854430.84,78.4,B
+PRD-046,SKU-216-IT ,IT & Networking Hardware,Stable,3551,58709242.68,79.16,B
+PRD-041,SKU-211-IT ,IT & Networking Hardware,Stable,4129,57562699.67,79.91,B
+PRD-056,SKU-226-IT ,IT & Networking Hardware,Seasonal,3578,56537559.0,80.64,B
+PRD-047,SKU-217-IT ,IT & Networking Hardware,Stable,3401,56423468.28,81.37,B
+PRD-045,SKU-215-IT ,IT & Networking Hardware,Seasonal,4742,55484909.76,82.09,B
+PRD-017,SKU-117-IND,Industrial Spare Parts,Stable,8421,54334864.8,82.79,B
+PRD-032,SKU-202-IT ,IT & Networking Hardware,Stable,5379,52141446.47,83.46,B
+PRD-053,SKU-223-IT ,IT & Networking Hardware,Stable,3026,48903833.94,84.09,B
+PRD-096,SKU-406-ELE,Electrical & Automation,Seasonal,2440,46656196.92,84.7,B
+PRD-029,SKU-129-IND,Industrial Spare Parts,Seasonal,6686,44835592.24,85.28,B
+PRD-010,SKU-110-IND,Industrial Spare Parts,Seasonal,17604,43270561.2,85.84,B
+PRD-038,SKU-208-IT ,IT & Networking Hardware,Stable,4778,42995772.0,86.39,B
+PRD-060,SKU-230-IT ,IT & Networking Hardware,Seasonal,3892,42505176.56,86.94,B
+PRD-027,SKU-127-IND,Industrial Spare Parts,Seasonal,7436,42332475.12,87.49,B
+PRD-021,SKU-121-IND,Industrial Spare Parts,Stable,7618,39910000.65,88.0,B
+PRD-049,SKU-219-IT ,IT & Networking Hardware,Stable,3738,39828934.25,88.52,B
+PRD-025,SKU-125-IND,Industrial Spare Parts,Erratic,6709,35467709.09,88.98,B
+PRD-058,SKU-228-IT ,IT & Networking Hardware,Seasonal,3779,33593601.9,89.41,B
+PRD-112,SKU-422-ELE,Electrical & Automation,Stable,2211,32633927.04,89.83,B
+PRD-014,SKU-114-IND,Industrial Spare Parts,Stable,10284,32120194.68,90.25,C
+PRD-057,SKU-227-IT ,IT & Networking Hardware,Stable,3126,28972173.1,90.62,C
+PRD-128,SKU-508-HEA,Healthcare & Lab Supplies,Stable,1635,23031573.45,90.92,C
+PRD-098,SKU-408-ELE,Electrical & Automation,Erratic,2928,22080110.9,91.21,C
+PRD-024,SKU-124-IND,Industrial Spare Parts,Erratic,6419,21490620.47,91.48,C
+PRD-023,SKU-123-IND,Industrial Spare Parts,Seasonal,8273,21033678.6,91.76,C
+PRD-055,SKU-225-IT ,IT & Networking Hardware,Erratic,3350,20020509.0,92.02,C
+PRD-040,SKU-210-IT ,IT & Networking Hardware,Stable,4437,19912986.6,92.27,C
+PRD-091,SKU-401-ELE,Electrical & Automation,Seasonal,2277,19448516.19,92.52,C
+PRD-129,SKU-509-HEA,Healthcare & Lab Supplies,Erratic,1906,18899183.7,92.77,C
+PRD-026,SKU-126-IND,Industrial Spare Parts,Erratic,6442,18866995.9,93.01,C
+PRD-050,SKU-220-IT ,IT & Networking Hardware,Stable,3697,18765324.0,93.25,C
+PRD-094,SKU-404-ELE,Electrical & Automation,Erratic,1980,17746159.58,93.48,C
+PRD-016,SKU-116-IND,Industrial Spare Parts,Seasonal,10893,16253433.78,93.69,C
+PRD-110,SKU-420-ELE,Electrical & Automation,Seasonal,2302,14646577.5,93.88,C
+PRD-093,SKU-403-ELE,Electrical & Automation,Stable,1661,14436762.0,94.07,C
+PRD-103,SKU-413-ELE,Electrical & Automation,Seasonal,2287,14357840.9,94.26,C
+PRD-105,SKU-415-ELE,Electrical & Automation,Seasonal,2342,14098477.6,94.44,C
+PRD-121,SKU-501-HEA,Healthcare & Lab Supplies,Stable,1883,13837374.24,94.62,C
+PRD-044,SKU-214-IT ,IT & Networking Hardware,Seasonal,4544,13270543.36,94.79,C
+PRD-104,SKU-414-ELE,Electrical & Automation,Seasonal,1972,12043897.56,94.94,C
+PRD-127,SKU-507-HEA,Healthcare & Lab Supplies,Stable,1735,11951954.2,95.1,C
+PRD-123,SKU-503-HEA,Healthcare & Lab Supplies,Stable,1536,11888556.36,95.25,C
+PRD-148,SKU-528-HEA,Healthcare & Lab Supplies,Seasonal,1596,11823508.75,95.41,C
+PRD-147,SKU-527-HEA,Healthcare & Lab Supplies,Erratic,1646,11520924.82,95.55,C
+PRD-141,SKU-521-HEA,Healthcare & Lab Supplies,Erratic,1757,11198746.13,95.7,C
+PRD-125,SKU-505-HEA,Healthcare & Lab Supplies,Stable,1524,11159906.1,95.84,C
+PRD-113,SKU-423-ELE,Electrical & Automation,Erratic,2166,11075201.28,95.99,C
+PRD-097,SKU-407-ELE,Electrical & Automation,Seasonal,2053,10513666.11,96.12,C
+PRD-100,SKU-410-ELE,Electrical & Automation,Erratic,2043,9965076.99,96.25,C
+PRD-122,SKU-502-HEA,Healthcare & Lab Supplies,Seasonal,1906,9906705.03,96.38,C
+PRD-119,SKU-429-ELE,Electrical & Automation,Stable,1548,9704053.41,96.5,C
+PRD-136,SKU-516-HEA,Healthcare & Lab Supplies,Stable,1642,9374554.58,96.63,C
+PRD-111,SKU-421-ELE,Electrical & Automation,Erratic,1976,9009674.34,96.74,C
+PRD-140,SKU-520-HEA,Healthcare & Lab Supplies,Stable,1293,8784933.08,96.86,C
+PRD-145,SKU-525-HEA,Healthcare & Lab Supplies,Stable,1557,8363375.46,96.96,C
+PRD-109,SKU-419-ELE,Electrical & Automation,Erratic,1819,8356066.09,97.07,C
+PRD-106,SKU-416-ELE,Electrical & Automation,Stable,2080,8287487.1,97.18,C
+PRD-092,SKU-402-ELE,Electrical & Automation,Stable,2461,8183469.88,97.28,C
+PRD-095,SKU-405-ELE,Electrical & Automation,Stable,1911,8047940.14,97.39,C
+PRD-099,SKU-409-ELE,Electrical & Automation,Stable,2044,7933714.64,97.49,C
+PRD-116,SKU-426-ELE,Electrical & Automation,Erratic,1291,7690393.2,97.59,C
+PRD-101,SKU-411-ELE,Electrical & Automation,Seasonal,2195,7459673.76,97.69,C
+PRD-130,SKU-510-HEA,Healthcare & Lab Supplies,Erratic,1997,7261155.68,97.78,C
+PRD-071,SKU-311-PAC,Packaging & Consumables,Seasonal,3013,6843496.4,97.87,C
+PRD-117,SKU-427-ELE,Electrical & Automation,Stable,1933,6516331.2,97.95,C
+PRD-120,SKU-430-ELE,Electrical & Automation,Stable,1879,6317691.61,98.04,C
+PRD-131,SKU-511-HEA,Healthcare & Lab Supplies,Stable,1646,6236116.5,98.12,C
+PRD-137,SKU-517-HEA,Healthcare & Lab Supplies,Erratic,1594,6137871.17,98.2,C
+PRD-102,SKU-412-ELE,Electrical & Automation,Seasonal,2193,6032757.04,98.27,C
+PRD-107,SKU-417-ELE,Electrical & Automation,Stable,1784,5928951.96,98.35,C
+PRD-134,SKU-514-HEA,Healthcare & Lab Supplies,Stable,1342,5657610.24,98.42,C
+PRD-150,SKU-530-HEA,Healthcare & Lab Supplies,Stable,1203,5546554.21,98.49,C
+PRD-062,SKU-302-PAC,Packaging & Consumables,Seasonal,4023,5397968.52,98.56,C
+PRD-138,SKU-518-HEA,Healthcare & Lab Supplies,Stable,1270,5393404.92,98.63,C
+PRD-142,SKU-522-HEA,Healthcare & Lab Supplies,Stable,1415,5249622.69,98.7,C
+PRD-143,SKU-523-HEA,Healthcare & Lab Supplies,Stable,1718,4619801.0,98.76,C
+PRD-126,SKU-506-HEA,Healthcare & Lab Supplies,Seasonal,1824,4592803.04,98.82,C
+PRD-072,SKU-312-PAC,Packaging & Consumables,Stable,2335,4212268.66,98.88,C
+PRD-146,SKU-526-HEA,Healthcare & Lab Supplies,Stable,1499,4076811.74,98.93,C
+PRD-065,SKU-305-PAC,Packaging & Consumables,Erratic,3432,3872555.52,98.98,C
+PRD-070,SKU-310-PAC,Packaging & Consumables,Stable,2875,3865282.47,99.03,C
+PRD-084,SKU-324-PAC,Packaging & Consumables,Seasonal,2752,3806219.34,99.08,C
+PRD-115,SKU-425-ELE,Electrical & Automation,Stable,2035,3662470.5,99.13,C
+PRD-073,SKU-313-PAC,Packaging & Consumables,Erratic,2278,3452290.52,99.17,C
+PRD-114,SKU-424-ELE,Electrical & Automation,Erratic,2132,3406485.86,99.21,C
+PRD-063,SKU-303-PAC,Packaging & Consumables,Stable,3125,3183611.76,99.25,C
+PRD-083,SKU-323-PAC,Packaging & Consumables,Seasonal,2722,3144101.24,99.3,C
+PRD-082,SKU-322-PAC,Packaging & Consumables,Stable,2151,3069492.94,99.34,C
+PRD-069,SKU-309-PAC,Packaging & Consumables,Seasonal,2978,2891776.0,99.37,C
+PRD-078,SKU-318-PAC,Packaging & Consumables,Seasonal,2686,2771372.24,99.41,C
+PRD-074,SKU-314-PAC,Packaging & Consumables,Seasonal,2924,2739113.1,99.44,C
+PRD-118,SKU-428-ELE,Electrical & Automation,Seasonal,2295,2699381.7,99.48,C
+PRD-133,SKU-513-HEA,Healthcare & Lab Supplies,Seasonal,1680,2503153.07,99.51,C
+PRD-064,SKU-304-PAC,Packaging & Consumables,Seasonal,3506,2474548.56,99.54,C
+PRD-081,SKU-321-PAC,Packaging & Consumables,Stable,2396,2437930.73,99.57,C
+PRD-080,SKU-320-PAC,Packaging & Consumables,Stable,2138,2386038.24,99.61,C
+PRD-067,SKU-307-PAC,Packaging & Consumables,Stable,3010,2369855.18,99.64,C
+PRD-144,SKU-524-HEA,Healthcare & Lab Supplies,Stable,1429,2307849.83,99.67,C
+PRD-087,SKU-327-PAC,Packaging & Consumables,Stable,2181,2100827.75,99.69,C
+PRD-061,SKU-301-PAC,Packaging & Consumables,Stable,2574,1991947.06,99.72,C
+PRD-085,SKU-325-PAC,Packaging & Consumables,Stable,1808,1962976.4,99.74,C
+PRD-089,SKU-329-PAC,Packaging & Consumables,Seasonal,2846,1938918.9,99.77,C
+PRD-149,SKU-529-HEA,Healthcare & Lab Supplies,Seasonal,1641,1892967.36,99.79,C
+PRD-124,SKU-504-HEA,Healthcare & Lab Supplies,Stable,1433,1712739.69,99.82,C
+PRD-108,SKU-418-ELE,Electrical & Automation,Seasonal,2024,1670511.95,99.84,C
+PRD-139,SKU-519-HEA,Healthcare & Lab Supplies,Stable,1647,1559313.48,99.86,C
+PRD-086,SKU-326-PAC,Packaging & Consumables,Stable,2090,1541326.39,99.88,C
+PRD-090,SKU-330-PAC,Packaging & Consumables,Stable,2015,1474505.1,99.9,C
+PRD-132,SKU-512-HEA,Healthcare & Lab Supplies,Stable,1400,1342136.64,99.91,C
+PRD-135,SKU-515-HEA,Healthcare & Lab Supplies,Stable,1862,1274151.84,99.93,C
+PRD-068,SKU-308-PAC,Packaging & Consumables,Stable,3165,989981.7,99.94,C
+PRD-079,SKU-319-PAC,Packaging & Consumables,Seasonal,2875,983203.84,99.96,C
+PRD-076,SKU-316-PAC,Packaging & Consumables,Stable,2054,980413.9,99.97,C
+PRD-066,SKU-306-PAC,Packaging & Consumables,Seasonal,3354,703766.88,99.98,C
+PRD-075,SKU-315-PAC,Packaging & Consumables,Stable,2302,702332.44,99.99,C
+PRD-077,SKU-317-PAC,Packaging & Consumables,Stable,2802,640768.5,100.0,C
+PRD-088,SKU-328-PAC,Packaging & Consumables,Stable,2398,377136.48,100.0,C

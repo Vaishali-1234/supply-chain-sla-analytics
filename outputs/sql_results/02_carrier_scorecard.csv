@@ -1,0 +1,6 @@
+carrier_id,carrier_name,service_tier,contract_sla_days,total_shipments,avg_transit_days,on_time_pct,sla_breach_pct,avg_days_late_when_breached,total_freight_inr,total_sla_penalty_inr,sla_rank
+CR-03,SwiftHaul Logistics,Standard Surface,5,8172,4.97,60.51,39.49,2.19,32011267.0,3549700.0,5
+CR-01,BlueDart Enterprise,Air & Priority,2,6155,2.15,68.24,31.76,1.52,57004868.0,3519000.0,4
+CR-05,MetroRail Parcel,Multimodal Rail,6,4014,4.75,83.03,16.97,1.71,13376104.0,646950.0,3
+CR-04,SafeXpress Cargo,Managed Surface,4,6724,3.07,88.95,11.05,1.39,31802719.0,928750.0,2
+CR-02,Delhivery Freight,Express Surface,4,8831,3.03,89.48,10.52,1.35,47728242.0,1114800.0,1

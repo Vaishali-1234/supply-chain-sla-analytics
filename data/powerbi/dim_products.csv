@@ -1,0 +1,151 @@
+product_id,sku_code,product_name,category,unit_cost_inr,unit_price_inr,weight_kg,holding_cost_rate_annual,demand_profile,primary_supplier_id
+PRD-001,SKU-101-IND,Industrial Unit 001,Industrial Spare Parts,5973.72,8587.7,12.92,0.22,Stable,SUP-07
+PRD-002,SKU-102-IND,Industrial Unit 002,Industrial Spare Parts,9018.62,10988.59,8.77,0.22,Stable,SUP-12
+PRD-003,SKU-103-IND,Industrial Unit 003,Industrial Spare Parts,9613.06,13716.19,8.65,0.22,Stable,SUP-02
+PRD-004,SKU-104-IND,Industrial Unit 004,Industrial Spare Parts,7258.5,9940.51,13.94,0.22,Stable,SUP-07
+PRD-005,SKU-105-IND,Industrial Unit 005,Industrial Spare Parts,15335.23,21676.58,4.47,0.22,Seasonal,SUP-06
+PRD-006,SKU-106-IND,Industrial Unit 006,Industrial Spare Parts,8804.23,12356.11,17.45,0.22,Stable,SUP-01
+PRD-007,SKU-107-IND,Industrial Unit 007,Industrial Spare Parts,4701.87,5815.47,3.38,0.22,Seasonal,SUP-04
+PRD-008,SKU-108-IND,Industrial Unit 008,Industrial Spare Parts,6740.08,9636.99,12.96,0.22,Stable,SUP-03
+PRD-009,SKU-109-IND,Industrial Unit 009,Industrial Spare Parts,7500.26,9722.16,6.04,0.22,Seasonal,SUP-08
+PRD-010,SKU-110-IND,Industrial Unit 010,Industrial Spare Parts,1754.92,2485.1,12.37,0.22,Seasonal,SUP-02
+PRD-011,SKU-111-IND,Industrial Unit 011,Industrial Spare Parts,5152.63,6959.26,3.55,0.22,Stable,SUP-06
+PRD-012,SKU-112-IND,Industrial Unit 012,Industrial Spare Parts,9358.97,13191.47,11.86,0.22,Seasonal,SUP-09
+PRD-013,SKU-113-IND,Industrial Unit 013,Industrial Spare Parts,5312.1,6317.39,8.54,0.22,Stable,SUP-04
+PRD-014,SKU-114-IND,Industrial Unit 014,Industrial Spare Parts,2672.14,3199.86,5.93,0.22,Stable,SUP-05
+PRD-015,SKU-115-IND,Industrial Unit 015,Industrial Spare Parts,8261.68,11691.68,12.36,0.22,Stable,SUP-06
+PRD-016,SKU-116-IND,Industrial Unit 016,Industrial Spare Parts,1304.07,1574.03,13.34,0.22,Seasonal,SUP-10
+PRD-017,SKU-117-IND,Industrial Unit 017,Industrial Spare Parts,5318.52,6518.88,12.9,0.22,Stable,SUP-02
+PRD-018,SKU-118-IND,Industrial Unit 018,Industrial Spare Parts,6457.39,8320.63,2.67,0.22,Stable,SUP-05
+PRD-019,SKU-119-IND,Industrial Unit 019,Industrial Spare Parts,7811.83,10857.76,5.67,0.22,Erratic,SUP-04
+PRD-020,SKU-120-IND,Industrial Unit 020,Industrial Spare Parts,7118.29,8980.95,2.82,0.22,Erratic,SUP-10
+PRD-021,SKU-121-IND,Industrial Unit 021,Industrial Spare Parts,4318.29,5491.95,10.93,0.22,Stable,SUP-06
+PRD-022,SKU-122-IND,Industrial Unit 022,Industrial Spare Parts,8230.06,10778.32,11.74,0.22,Seasonal,SUP-11
+PRD-023,SKU-123-IND,Industrial Unit 023,Industrial Spare Parts,1980.46,2583.99,1.9,0.22,Seasonal,SUP-03
+PRD-024,SKU-124-IND,Industrial Unit 024,Industrial Spare Parts,2566.84,3481.39,4.07,0.22,Erratic,SUP-04
+PRD-025,SKU-125-IND,Industrial Unit 025,Industrial Spare Parts,4119.75,5591.63,1.58,0.22,Erratic,SUP-06
+PRD-026,SKU-126-IND,Industrial Unit 026,Industrial Spare Parts,2316.22,3071.3,9.44,0.22,Erratic,SUP-06
+PRD-027,SKU-127-IND,Industrial Unit 027,Industrial Spare Parts,4581.93,5773.66,6.77,0.22,Seasonal,SUP-11
+PRD-028,SKU-128-IND,Industrial Unit 028,Industrial Spare Parts,8702.12,12608.05,3.56,0.22,Seasonal,SUP-06
+PRD-029,SKU-129-IND,Industrial Unit 029,Industrial Spare Parts,5556.38,7025.32,12.28,0.22,Seasonal,SUP-12
+PRD-030,SKU-130-IND,Industrial Unit 030,Industrial Spare Parts,14089.38,17598.54,1.83,0.22,Seasonal,SUP-10
+PRD-031,SKU-201-IT ,IT Unit 031,IT & Networking Hardware,44422.46,63189.86,4.35,0.25,Erratic,SUP-08
+PRD-032,SKU-202-IT ,IT Unit 032,IT & Networking Hardware,6886.64,10060.09,2.64,0.25,Stable,SUP-04
+PRD-033,SKU-203-IT ,IT Unit 033,IT & Networking Hardware,15694.68,22718.1,9.18,0.25,Erratic,SUP-03
+PRD-034,SKU-204-IT ,IT Unit 034,IT & Networking Hardware,9049.15,12773.81,8.21,0.25,Stable,SUP-11
+PRD-035,SKU-205-IT ,IT Unit 035,IT & Networking Hardware,18423.21,23190.0,11.29,0.25,Stable,SUP-01
+PRD-036,SKU-206-IT ,IT Unit 036,IT & Networking Hardware,10838.66,13372.53,7.51,0.25,Erratic,SUP-02
+PRD-037,SKU-207-IT ,IT Unit 037,IT & Networking Hardware,14125.02,19961.78,11.68,0.25,Seasonal,SUP-06
+PRD-038,SKU-208-IT ,IT Unit 038,IT & Networking Hardware,7475.73,9117.0,8.39,0.25,Stable,SUP-02
+PRD-039,SKU-209-IT ,IT Unit 039,IT & Networking Hardware,14895.47,20173.46,3.04,0.25,Erratic,SUP-01
+PRD-040,SKU-210-IT ,IT Unit 040,IT & Networking Hardware,3731.05,4541.16,11.19,0.25,Stable,SUP-09
+PRD-041,SKU-211-IT ,IT Unit 041,IT & Networking Hardware,10428.83,14379.89,11.5,0.25,Stable,SUP-12
+PRD-042,SKU-212-IT ,IT Unit 042,IT & Networking Hardware,11839.39,16222.24,1.99,0.25,Stable,SUP-12
+PRD-043,SKU-213-IT ,IT Unit 043,IT & Networking Hardware,21467.89,29170.84,11.25,0.25,Erratic,SUP-06
+PRD-044,SKU-214-IT ,IT Unit 044,IT & Networking Hardware,2496.03,3027.04,10.09,0.25,Seasonal,SUP-06
+PRD-045,SKU-215-IT ,IT Unit 045,IT & Networking Hardware,8870.82,12080.32,10.52,0.25,Seasonal,SUP-04
+PRD-046,SKU-216-IT ,IT Unit 046,IT & Networking Hardware,11653.32,16783.66,5.88,0.25,Stable,SUP-05
+PRD-047,SKU-217-IT ,IT Unit 047,IT & Networking Hardware,12175.96,17350.39,1.98,0.25,Stable,SUP-06
+PRD-048,SKU-218-IT ,IT Unit 048,IT & Networking Hardware,19442.74,24752.56,2.41,0.25,Erratic,SUP-08
+PRD-049,SKU-219-IT ,IT Unit 049,IT & Networking Hardware,8873.17,10879.25,2.09,0.25,Stable,SUP-09
+PRD-050,SKU-220-IT ,IT Unit 050,IT & Networking Hardware,3803.31,5162.4,8.42,0.25,Stable,SUP-01
+PRD-051,SKU-221-IT ,IT Unit 051,IT & Networking Hardware,13054.53,18831.18,10.33,0.25,Stable,SUP-06
+PRD-052,SKU-222-IT ,IT Unit 052,IT & Networking Hardware,19460.24,26297.98,5.46,0.25,Stable,SUP-03
+PRD-053,SKU-223-IT ,IT Unit 053,IT & Networking Hardware,13739.86,16427.22,11.16,0.25,Stable,SUP-11
+PRD-054,SKU-224-IT ,IT Unit 054,IT & Networking Hardware,23454.97,33320.31,9.53,0.25,Seasonal,SUP-11
+PRD-055,SKU-225-IT ,IT Unit 055,IT & Networking Hardware,4622.77,6198.3,6.56,0.25,Erratic,SUP-11
+PRD-056,SKU-226-IT ,IT Unit 056,IT & Networking Hardware,13225.24,16663.0,2.37,0.25,Seasonal,SUP-06
+PRD-057,SKU-227-IT ,IT Unit 057,IT & Networking Hardware,7509.91,9689.69,4.9,0.25,Stable,SUP-06
+PRD-058,SKU-228-IT ,IT Unit 058,IT & Networking Hardware,6249.63,9153.57,11.06,0.25,Seasonal,SUP-05
+PRD-059,SKU-229-IT ,IT Unit 059,IT & Networking Hardware,18994.11,27248.35,8.11,0.25,Erratic,SUP-07
+PRD-060,SKU-230-IT ,IT Unit 060,IT & Networking Hardware,7932.75,11109.56,3.07,0.25,Seasonal,SUP-07
+PRD-061,SKU-301-PAC,Packaging Unit 061,Packaging & Consumables,649.17,784.54,6.31,0.16,Stable,SUP-07
+PRD-062,SKU-302-PAC,Packaging Unit 062,Packaging & Consumables,975.28,1385.16,5.25,0.16,Seasonal,SUP-12
+PRD-063,SKU-303-PAC,Packaging Unit 063,Packaging & Consumables,826.71,1038.36,5.22,0.16,Stable,SUP-07
+PRD-064,SKU-304-PAC,Packaging Unit 064,Packaging & Consumables,543.87,735.16,4.23,0.16,Seasonal,SUP-08
+PRD-065,SKU-305-PAC,Packaging Unit 065,Packaging & Consumables,869.15,1153.92,5.3,0.16,Erratic,SUP-11
+PRD-066,SKU-306-PAC,Packaging Unit 066,Packaging & Consumables,154.27,212.49,3.85,0.16,Seasonal,SUP-02
+PRD-067,SKU-307-PAC,Packaging Unit 067,Packaging & Consumables,573.86,831.82,6.6,0.16,Stable,SUP-10
+PRD-068,SKU-308-PAC,Packaging Unit 068,Packaging & Consumables,263.04,322.05,7.99,0.16,Stable,SUP-05
+PRD-069,SKU-309-PAC,Packaging Unit 069,Packaging & Consumables,760.83,1024.0,7.99,0.16,Seasonal,SUP-08
+PRD-070,SKU-310-PAC,Packaging Unit 070,Packaging & Consumables,1022.58,1426.83,8.11,0.16,Stable,SUP-06
+PRD-071,SKU-311-PAC,Packaging Unit 071,Packaging & Consumables,1938.39,2358.2,5.21,0.16,Seasonal,SUP-07
+PRD-072,SKU-312-PAC,Packaging Unit 072,Packaging & Consumables,1442.39,1829.83,4.17,0.16,Stable,SUP-01
+PRD-073,SKU-313-PAC,Packaging Unit 073,Packaging & Consumables,1103.45,1560.71,1.38,0.16,Erratic,SUP-01
+PRD-074,SKU-314-PAC,Packaging Unit 074,Packaging & Consumables,782.05,947.79,8.49,0.16,Seasonal,SUP-11
+PRD-075,SKU-315-PAC,Packaging Unit 075,Packaging & Consumables,222.94,323.06,0.73,0.16,Stable,SUP-06
+PRD-076,SKU-316-PAC,Packaging Unit 076,Packaging & Consumables,329.91,479.42,5.75,0.16,Stable,SUP-02
+PRD-077,SKU-317-PAC,Packaging Unit 077,Packaging & Consumables,173.12,235.75,6.91,0.16,Stable,SUP-04
+PRD-078,SKU-318-PAC,Packaging Unit 078,Packaging & Consumables,720.11,1050.16,6.68,0.16,Seasonal,SUP-11
+PRD-079,SKU-319-PAC,Packaging Unit 079,Packaging & Consumables,280.65,348.16,1.5,0.16,Seasonal,SUP-07
+PRD-080,SKU-320-PAC,Packaging Unit 080,Packaging & Consumables,922.38,1131.36,6.38,0.16,Stable,SUP-09
+PRD-081,SKU-321-PAC,Packaging Unit 081,Packaging & Consumables,699.91,1031.71,5.39,0.16,Stable,SUP-01
+PRD-082,SKU-322-PAC,Packaging Unit 082,Packaging & Consumables,1081.31,1506.13,1.89,0.16,Stable,SUP-08
+PRD-083,SKU-323-PAC,Packaging Unit 083,Packaging & Consumables,883.16,1163.62,6.77,0.16,Seasonal,SUP-11
+PRD-084,SKU-324-PAC,Packaging Unit 084,Packaging & Consumables,1101.9,1399.86,5.12,0.16,Seasonal,SUP-07
+PRD-085,SKU-325-PAC,Packaging Unit 085,Packaging & Consumables,894.06,1094.8,4.57,0.16,Stable,SUP-11
+PRD-086,SKU-326-PAC,Packaging Unit 086,Packaging & Consumables,622.11,785.99,2.94,0.16,Stable,SUP-06
+PRD-087,SKU-327-PAC,Packaging Unit 087,Packaging & Consumables,780.45,1017.35,3.77,0.16,Stable,SUP-12
+PRD-088,SKU-328-PAC,Packaging Unit 088,Packaging & Consumables,128.56,167.84,4.29,0.16,Stable,SUP-08
+PRD-089,SKU-329-PAC,Packaging Unit 089,Packaging & Consumables,512.8,713.1,5.68,0.16,Seasonal,SUP-08
+PRD-090,SKU-330-PAC,Packaging Unit 090,Packaging & Consumables,571.32,748.1,5.51,0.16,Stable,SUP-04
+PRD-091,SKU-401-ELE,Electrical Unit 091,Electrical & Automation,5943.71,8594.13,12.97,0.2,Seasonal,SUP-09
+PRD-092,SKU-402-ELE,Electrical Unit 092,Electrical & Automation,2380.45,3406.94,7.42,0.2,Stable,SUP-07
+PRD-093,SKU-403-ELE,Electrical Unit 093,Electrical & Automation,7783.3,9314.04,4.65,0.2,Stable,SUP-06
+PRD-094,SKU-404-ELE,Electrical Unit 094,Electrical & Automation,7799.68,9237.98,11.75,0.2,Erratic,SUP-03
+PRD-095,SKU-405-ELE,Electrical Unit 095,Electrical & Automation,3143.73,4276.27,2.56,0.2,Stable,SUP-07
+PRD-096,SKU-406-ELE,Electrical Unit 096,Electrical & Automation,15876.21,20214.99,9.94,0.2,Seasonal,SUP-12
+PRD-097,SKU-407-ELE,Electrical Unit 097,Electrical & Automation,4559.08,5394.39,3.72,0.2,Seasonal,SUP-06
+PRD-098,SKU-408-ELE,Electrical Unit 098,Electrical & Automation,5211.55,7696.1,8.23,0.2,Erratic,SUP-02
+PRD-099,SKU-409-ELE,Electrical Unit 099,Electrical & Automation,2974.7,3910.16,6.1,0.2,Stable,SUP-11
+PRD-100,SKU-410-ELE,Electrical Unit 100,Electrical & Automation,4177.41,5118.17,3.35,0.2,Erratic,SUP-10
+PRD-101,SKU-411-ELE,Electrical Unit 101,Electrical & Automation,2729.5,3459.96,7.37,0.2,Seasonal,SUP-09
+PRD-102,SKU-412-ELE,Electrical Unit 102,Electrical & Automation,2006.51,2875.48,9.29,0.2,Seasonal,SUP-06
+PRD-103,SKU-413-ELE,Electrical Unit 103,Electrical & Automation,5331.49,6384.1,5.77,0.2,Seasonal,SUP-11
+PRD-104,SKU-414-ELE,Electrical Unit 104,Electrical & Automation,4453.94,6282.68,12.08,0.2,Seasonal,SUP-05
+PRD-105,SKU-415-ELE,Electrical Unit 105,Electrical & Automation,4234.55,6076.93,5.43,0.2,Seasonal,SUP-11
+PRD-106,SKU-416-ELE,Electrical Unit 106,Electrical & Automation,2763.26,4021.1,9.2,0.2,Stable,SUP-07
+PRD-107,SKU-417-ELE,Electrical Unit 107,Electrical & Automation,2884.47,3425.16,13.06,0.2,Stable,SUP-06
+PRD-108,SKU-418-ELE,Electrical Unit 108,Electrical & Automation,690.46,872.33,10.14,0.2,Seasonal,SUP-04
+PRD-109,SKU-419-ELE,Electrical Unit 109,Electrical & Automation,3569.7,4723.61,10.9,0.2,Erratic,SUP-07
+PRD-110,SKU-420-ELE,Electrical Unit 110,Electrical & Automation,4520.42,6509.59,2.48,0.2,Seasonal,SUP-09
+PRD-111,SKU-421-ELE,Electrical Unit 111,Electrical & Automation,3386.77,4660.98,13.61,0.2,Erratic,SUP-02
+PRD-112,SKU-422-ELE,Electrical Unit 112,Electrical & Automation,12034.5,15451.67,2.61,0.2,Stable,SUP-04
+PRD-113,SKU-423-ELE,Electrical Unit 113,Electrical & Automation,3563.74,5258.88,7.04,0.2,Erratic,SUP-03
+PRD-114,SKU-424-ELE,Electrical Unit 114,Electrical & Automation,1226.78,1652.03,11.43,0.2,Erratic,SUP-05
+PRD-115,SKU-425-ELE,Electrical Unit 115,Electrical & Automation,1453.92,1878.19,1.63,0.2,Stable,SUP-12
+PRD-116,SKU-426-ELE,Electrical Unit 116,Electrical & Automation,4307.98,6201.93,10.61,0.2,Erratic,SUP-09
+PRD-117,SKU-427-ELE,Electrical Unit 117,Electrical & Automation,2552.67,3488.4,12.16,0.2,Stable,SUP-12
+PRD-118,SKU-428-ELE,Electrical Unit 118,Electrical & Automation,916.47,1191.78,12.64,0.2,Seasonal,SUP-07
+PRD-119,SKU-429-ELE,Electrical Unit 119,Electrical & Automation,4960.78,6371.67,12.09,0.2,Stable,SUP-09
+PRD-120,SKU-430-ELE,Electrical Unit 120,Electrical & Automation,2412.58,3488.51,3.44,0.2,Stable,SUP-08
+PRD-121,SKU-501-HEA,Healthcare Unit 121,Healthcare & Lab Supplies,5369.4,7636.52,5.99,0.24,Stable,SUP-10
+PRD-122,SKU-502-HEA,Healthcare Unit 122,Healthcare & Lab Supplies,3606.36,5334.79,4.32,0.24,Seasonal,SUP-05
+PRD-123,SKU-503-HEA,Healthcare Unit 123,Healthcare & Lab Supplies,5869.41,7800.89,1.15,0.24,Stable,SUP-01
+PRD-124,SKU-504-HEA,Healthcare Unit 124,Healthcare & Lab Supplies,921.08,1212.13,3.95,0.24,Stable,SUP-01
+PRD-125,SKU-505-HEA,Healthcare Unit 125,Healthcare & Lab Supplies,5332.21,7494.9,3.43,0.24,Stable,SUP-05
+PRD-126,SKU-506-HEA,Healthcare Unit 126,Healthcare & Lab Supplies,1760.31,2557.24,3.37,0.24,Seasonal,SUP-11
+PRD-127,SKU-507-HEA,Healthcare Unit 127,Healthcare & Lab Supplies,5478.67,6956.9,1.75,0.24,Stable,SUP-03
+PRD-128,SKU-508-HEA,Healthcare Unit 128,Healthcare & Lab Supplies,10122.72,14349.89,4.79,0.24,Stable,SUP-02
+PRD-129,SKU-509-HEA,Healthcare Unit 129,Healthcare & Lab Supplies,7410.02,10243.46,4.96,0.24,Erratic,SUP-04
+PRD-130,SKU-510-HEA,Healthcare Unit 130,Healthcare & Lab Supplies,3252.79,3937.72,4.06,0.24,Erratic,SUP-10
+PRD-131,SKU-511-HEA,Healthcare Unit 131,Healthcare & Lab Supplies,3300.01,3929.5,5.77,0.24,Stable,SUP-04
+PRD-132,SKU-512-HEA,Healthcare Unit 132,Healthcare & Lab Supplies,740.88,975.39,3.29,0.24,Stable,SUP-01
+PRD-133,SKU-513-HEA,Healthcare Unit 133,Healthcare & Lab Supplies,1180.46,1529.11,0.74,0.24,Seasonal,SUP-06
+PRD-134,SKU-514-HEA,Healthcare Unit 134,Healthcare & Lab Supplies,3345.21,4365.44,0.41,0.24,Stable,SUP-03
+PRD-135,SKU-515-HEA,Healthcare Unit 135,Healthcare & Lab Supplies,528.9,704.73,3.14,0.24,Stable,SUP-05
+PRD-136,SKU-516-HEA,Healthcare Unit 136,Healthcare & Lab Supplies,4719.02,5937.02,2.21,0.24,Stable,SUP-06
+PRD-137,SKU-517-HEA,Healthcare Unit 137,Healthcare & Lab Supplies,3198.63,3993.41,2.25,0.24,Erratic,SUP-06
+PRD-138,SKU-518-HEA,Healthcare Unit 138,Healthcare & Lab Supplies,3496.66,4283.88,0.67,0.24,Stable,SUP-01
+PRD-139,SKU-519-HEA,Healthcare Unit 139,Healthcare & Lab Supplies,777.0,960.76,0.58,0.24,Stable,SUP-09
+PRD-140,SKU-520-HEA,Healthcare Unit 140,Healthcare & Lab Supplies,5345.59,7254.28,5.16,0.24,Stable,SUP-08
+PRD-141,SKU-521-HEA,Healthcare Unit 141,Healthcare & Lab Supplies,5560.34,6832.67,4.73,0.24,Erratic,SUP-04
+PRD-142,SKU-522-HEA,Healthcare Unit 142,Healthcare & Lab Supplies,2863.48,3897.27,5.91,0.24,Stable,SUP-04
+PRD-143,SKU-523-HEA,Healthcare Unit 143,Healthcare & Lab Supplies,1914.07,2717.53,3.76,0.24,Stable,SUP-07
+PRD-144,SKU-524-HEA,Healthcare Unit 144,Healthcare & Lab Supplies,1395.46,1659.13,2.34,0.24,Stable,SUP-05
+PRD-145,SKU-525-HEA,Healthcare Unit 145,Healthcare & Lab Supplies,3956.74,5509.47,4.54,0.24,Stable,SUP-02
+PRD-146,SKU-526-HEA,Healthcare Unit 146,Healthcare & Lab Supplies,2255.17,2758.33,4.28,0.24,Stable,SUP-11
+PRD-147,SKU-527-HEA,Healthcare Unit 147,Healthcare & Lab Supplies,6103.6,7209.59,0.49,0.24,Erratic,SUP-07
+PRD-148,SKU-528-HEA,Healthcare Unit 148,Healthcare & Lab Supplies,5505.97,7951.25,3.4,0.24,Seasonal,SUP-08
+PRD-149,SKU-529-HEA,Healthcare Unit 149,Healthcare & Lab Supplies,895.6,1216.56,2.05,0.24,Seasonal,SUP-12
+PRD-150,SKU-530-HEA,Healthcare Unit 150,Healthcare & Lab Supplies,3733.75,4664.89,5.29,0.24,Stable,SUP-11

@@ -1,0 +1,358 @@
+{
+  "executive_kpis": {
+    "total_shipments": 33896,
+    "total_revenue_inr": 7735787804.07,
+    "total_freight_cost_inr": 181923200.04,
+    "total_sla_penalty_inr": 9759200.0,
+    "on_time_pct": 77.77,
+    "in_full_pct": 88.27,
+    "otif_pct": 69.12,
+    "avg_transit_days": 3.55,
+    "avg_delay_days_when_late": 1.79,
+    "est_annual_sla_penalty_savings_inr": 1387100.0,
+    "est_annual_carrying_savings_inr": 64152349.42,
+    "est_total_annual_savings_inr": 65539449.42
+  },
+  "hypothesis_tests": [
+    {
+      "test_name": "Chi-Square: Carrier vs. SLA Breach",
+      "metric_compared": "On-Time Rate across 5 Carriers",
+      "statistic": 2982.45,
+      "p_value": 0.0,
+      "significant_at_0_01": true,
+      "insight": "SLA breach rates differ significantly across carriers (p < 0.001)."
+    },
+    {
+      "test_name": "Chi-Square: Peak Season (Q4) vs. SLA Breach",
+      "metric_compared": "Breach Rate 31.6% (Peak) vs 18.1% (Non-Peak)",
+      "statistic": 766.95,
+      "p_value": 8.267079264529243e-169,
+      "significant_at_0_01": true,
+      "insight": "Peak Q4 raises SLA breach rate by +13.6 percentage points."
+    },
+    {
+      "test_name": "Mann-Whitney U: SwiftHaul (DEL/MUM) Delay Days",
+      "metric_compared": "Mean Delay 1.95d vs 0.22d",
+      "statistic": 92924604.5,
+      "p_value": 0.0,
+      "significant_at_0_01": true,
+      "insight": "SwiftHaul on Delhi & Mumbai hubs exhibits statistically severe delay inflation."
+    },
+    {
+      "test_name": "Welch t-test: Tier-1 vs. Tier-2 Supplier Fill Rate",
+      "metric_compared": "Mean Fill 98.30% (Tier-1) vs 95.56% (Tier-2)",
+      "statistic": 27.85,
+      "p_value": 6.098580495220715e-168,
+      "significant_at_0_01": true,
+      "insight": "Tier-2 suppliers have significantly lower quantity fill rates, driving short-shipped orders."
+    }
+  ],
+  "abc_xyz_summary": {
+    "total_skus": 150,
+    "total_carrying_cost_24m_inr": 225778690.6,
+    "potential_annual_carrying_savings_inr": 64152349.42,
+    "a_class_rev_share_pct": 69.08,
+    "matrix": [
+      {
+        "abc_class": "A",
+        "xyz_class": "X",
+        "abc_xyz_segment": "AX",
+        "sku_count": 6,
+        "total_revenue_inr": 2412993255.58,
+        "total_carrying_cost_inr": 67482224.18,
+        "total_stockout_days": 1772,
+        "potential_annual_savings_inr": 14021655.6
+      },
+      {
+        "abc_class": "A",
+        "xyz_class": "Y",
+        "abc_xyz_segment": "AY",
+        "sku_count": 15,
+        "total_revenue_inr": 2704374435.97,
+        "total_carrying_cost_inr": 78820754.42,
+        "total_stockout_days": 1821,
+        "potential_annual_savings_inr": 18670269.61
+      },
+      {
+        "abc_class": "A",
+        "xyz_class": "Z",
+        "abc_xyz_segment": "AZ",
+        "sku_count": 2,
+        "total_revenue_inr": 226643119.79000002,
+        "total_carrying_cost_inr": 7296673.85,
+        "total_stockout_days": 98,
+        "potential_annual_savings_inr": 2509613.32
+      },
+      {
+        "abc_class": "B",
+        "xyz_class": "X",
+        "abc_xyz_segment": "BX",
+        "sku_count": 4,
+        "total_revenue_inr": 264906135.25,
+        "total_carrying_cost_inr": 8210428.64,
+        "total_stockout_days": 398,
+        "potential_annual_savings_inr": 2151914.2800000003
+      },
+      {
+        "abc_class": "B",
+        "xyz_class": "Y",
+        "abc_xyz_segment": "BY",
+        "sku_count": 21,
+        "total_revenue_inr": 1162643507.73,
+        "total_carrying_cost_inr": 35844813.71,
+        "total_stockout_days": 1275,
+        "potential_annual_savings_inr": 11558943.6
+      },
+      {
+        "abc_class": "B",
+        "xyz_class": "Z",
+        "abc_xyz_segment": "BZ",
+        "sku_count": 4,
+        "total_revenue_inr": 177790163.51,
+        "total_carrying_cost_inr": 5747977.97,
+        "total_stockout_days": 145,
+        "potential_annual_savings_inr": 2372995.81
+      },
+      {
+        "abc_class": "C",
+        "xyz_class": "Y",
+        "abc_xyz_segment": "CY",
+        "sku_count": 48,
+        "total_revenue_inr": 369733746.07,
+        "total_carrying_cost_inr": 10721014.61,
+        "total_stockout_days": 1530,
+        "potential_annual_savings_inr": 4958836.7
+      },
+      {
+        "abc_class": "C",
+        "xyz_class": "Z",
+        "abc_xyz_segment": "CZ",
+        "sku_count": 50,
+        "total_revenue_inr": 416703440.17,
+        "total_carrying_cost_inr": 11654803.22,
+        "total_stockout_days": 973,
+        "potential_annual_savings_inr": 7908120.5
+      }
+    ]
+  },
+  "ml_summary": {
+    "best_model": "Gradient Boosting",
+    "best_roc_auc": 0.9595,
+    "test_samples": 8474,
+    "base_breach_rate_pct": 22.23,
+    "confusion_matrix": [
+      [
+        6255,
+        335
+      ],
+      [
+        449,
+        1435
+      ]
+    ],
+    "benchmarks": [
+      {
+        "model": "Logistic Regression",
+        "roc_auc": 0.8787,
+        "accuracy": 0.8,
+        "precision": 0.5341,
+        "recall": 0.7866,
+        "f1": 0.6362
+      },
+      {
+        "model": "Random Forest",
+        "roc_auc": 0.9537,
+        "accuracy": 0.8904,
+        "precision": 0.6936,
+        "recall": 0.9082,
+        "f1": 0.7865
+      },
+      {
+        "model": "Gradient Boosting",
+        "roc_auc": 0.9595,
+        "accuracy": 0.9075,
+        "precision": 0.8107,
+        "recall": 0.7617,
+        "f1": 0.7854
+      }
+    ],
+    "roc_curve": {
+      "fpr": [
+        0.0,
+        0.0008,
+        0.0023,
+        0.0042,
+        0.0061,
+        0.0077,
+        0.0099,
+        0.0112,
+        0.0129,
+        0.0153,
+        0.0176,
+        0.0208,
+        0.0234,
+        0.0263,
+        0.029,
+        0.0323,
+        0.0352,
+        0.0379,
+        0.0407,
+        0.0431,
+        0.0457,
+        0.0483,
+        0.0514,
+        0.0537,
+        0.0569,
+        0.0621,
+        0.0663,
+        0.0706,
+        0.0744,
+        0.0785,
+        0.0836,
+        0.0894,
+        0.093,
+        0.0971,
+        0.103,
+        0.1082,
+        0.1194,
+        0.1273,
+        0.1375,
+        0.1446,
+        0.1602,
+        0.1706,
+        0.1866,
+        0.2052,
+        0.2208,
+        0.2367,
+        0.2665,
+        0.2968,
+        0.3385,
+        0.37,
+        0.3933,
+        0.4442,
+        0.4888,
+        0.5331,
+        0.5607,
+        0.6159,
+        0.676,
+        0.7548,
+        0.7813,
+        0.8731,
+        0.9432
+      ],
+      "tpr": [
+        0.0,
+        0.1343,
+        0.302,
+        0.3779,
+        0.4305,
+        0.4713,
+        0.509,
+        0.5249,
+        0.5451,
+        0.5663,
+        0.5855,
+        0.5998,
+        0.6253,
+        0.6476,
+        0.6603,
+        0.6762,
+        0.6906,
+        0.7038,
+        0.7144,
+        0.7277,
+        0.7394,
+        0.7548,
+        0.7659,
+        0.7792,
+        0.7914,
+        0.802,
+        0.81,
+        0.8217,
+        0.8317,
+        0.8418,
+        0.8519,
+        0.8625,
+        0.8737,
+        0.8843,
+        0.8938,
+        0.9013,
+        0.9098,
+        0.9183,
+        0.9278,
+        0.9331,
+        0.9395,
+        0.9459,
+        0.9522,
+        0.9597,
+        0.9666,
+        0.9713,
+        0.9761,
+        0.9809,
+        0.9851,
+        0.9873,
+        0.9889,
+        0.9926,
+        0.9963,
+        0.9979,
+        0.9995,
+        0.9995,
+        0.9995,
+        0.9995,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "feature_importance": [
+      {
+        "feature": "carrier_id",
+        "importance": 0.2171
+      },
+      {
+        "feature": "warehouse_id",
+        "importance": 0.1419
+      },
+      {
+        "feature": "weather_disruption_flag",
+        "importance": 0.0968
+      },
+      {
+        "feature": "is_peak_season",
+        "importance": 0.0539
+      },
+      {
+        "feature": "reliability_score",
+        "importance": 0.044
+      },
+      {
+        "feature": "is_monsoon_season",
+        "importance": 0.0202
+      },
+      {
+        "feature": "distance_km",
+        "importance": 0.0086
+      },
+      {
+        "feature": "shipment_mode",
+        "importance": 0.0082
+      },
+      {
+        "feature": "priority_level",
+        "importance": 0.0037
+      },
+      {
+        "feature": "demand_profile",
+        "importance": 0.0002
+      }
+    ]
+  },
+  "sql_tables_exported": [
+    "01_monthly_otif_trend",
+    "02_carrier_scorecard",
+    "03_lane_bottlenecks",
+    "04_supplier_reliability",
+    "05_sql_abc_pareto",
+    "06_seasonal_stress_test"
+  ]
+}

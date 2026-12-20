@@ -1,0 +1,6 @@
+carrier_id,carrier_name,service_tier,base_cost_per_kg_inr,contract_sla_days,penalty_per_late_order_inr
+CR-01,BlueDart Enterprise,Air & Priority,42.0,2,1800
+CR-02,Delhivery Freight,Express Surface,24.0,4,1200
+CR-03,SwiftHaul Logistics,Standard Surface,17.5,5,1100
+CR-04,SafeXpress Cargo,Managed Surface,21.0,4,1250
+CR-05,MetroRail Parcel,Multimodal Rail,15.0,6,950

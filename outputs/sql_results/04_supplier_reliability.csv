@@ -1,0 +1,13 @@
+supplier_id,supplier_name,supplier_tier,contracted_lead_days,total_orders,actual_avg_lead_days,lead_time_slip_days,in_full_pct,avg_qty_fill_rate_pct,total_unfulfilled_units
+SUP-10,Eastern Port Imports,Tier-2,10,1293,12.2,2.2,77.18,94.11,1951
+SUP-08,Narmada Chemical Inputs,Tier-2,8,1795,10.01,2.01,77.33,94.58,2546
+SUP-06,Bharat Fasteners & Alloys,Tier-2,7,5037,9.02,2.02,81.26,95.36,5727
+SUP-12,Metro Hardware Distributors,Tier-2,6,3528,8.09,2.09,84.35,96.24,3198
+SUP-04,Kaveri Polymers Ltd,Tier-2,6,2931,6.31,0.31,84.99,96.33,2710
+SUP-05,Zenith Electronics Supply,Tier-1,9,1676,9.33,0.33,88.9,97.28,1071
+SUP-03,Vanguard Packaging Corp,Tier-1,5,1673,5.31,0.31,90.2,97.53,1010
+SUP-09,Surya Consumer Goods,Tier-1,4,1419,4.24,0.24,92.32,98.05,683
+SUP-07,Indus Automation Parts,Tier-1,4,6905,4.29,0.29,93.44,98.41,2673
+SUP-01,Apex Industrial Components,Tier-1,4,1955,4.32,0.32,94.02,98.54,721
+SUP-11,Trident Medical & Lab,Tier-1,5,2126,5.3,0.3,94.21,98.55,820
+SUP-02,Deccan Precision Tech,Tier-1,3,3558,3.31,0.31,94.77,98.73,1152

@@ -1,0 +1,7 @@
+warehouse_id,warehouse_name,region,city,state,capacity_units,monthly_fixed_cost_inr
+WH-BLR,Bengaluru South Hub,South,Bengaluru,Karnataka,95000,1450000
+WH-HYD,Hyderabad Central Hub,South,Hyderabad,Telangana,78000,1180000
+WH-MUM,Mumbai Bhiwandi Hub,West,Mumbai,Maharashtra,110000,1720000
+WH-DEL,Delhi-NCR Gurugram Hub,North,Gurugram,Haryana,105000,1650000
+WH-PUN,Pune Chakan Hub,West,Pune,Maharashtra,65000,960000
+WH-CHE,Chennai Sriperumbudur Hub,South,Chennai,Tamil Nadu,72000,1080000
